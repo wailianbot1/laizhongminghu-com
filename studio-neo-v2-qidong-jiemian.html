@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio NEO V2 一直停在启动界面怎么办：先分清是加载慢还是卡住，再按顺序排查</title>
+<meta name="description" content="Studio NEO V2 一直停在启动界面怎么办：先分清是加载慢还是卡住，再按顺序排查">
+<link rel="canonical" href="https://wailianbot1.github.io/laizhongminghu-com/studio-neo-v2-qidong-jiemian.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/laizhongminghu-com/">资料笔记</a></p>
+<h1>Studio NEO V2 一直停在启动界面怎么办：先分清是加载慢还是卡住，再按顺序排查</h1>
+<p>搜「studio neo v2 一直停在启动界面」「hs2工作室一直卡在加载」「studioneov2打不开」的人，常见的情况是：双击工作室后，画面停在启动界面不动，等了很久也没进到编辑界面。这篇笔记把判断方法和排查顺序整理在一起。本文与 ILLUSION、ILLGAMES 无隶属关系；甜心选择2 和它附带的 Studio NEO V2 都只能在 Windows 电脑上运行，没有手机版。</p>
+<h2>先弄清 Studio NEO V2 是什么</h2>
+<ul><li>Studio NEO V2（也写作 StudioNEOV2）是甜心选择2（Honey Select 2）附带的场景编辑工作室，用来把做好的角色放进场景、摆放道具和灯光、调整姿势并截图。它不是游戏本体。</li><li>名字相近的 Studio NEO 初代，是随甜心选择 Party 发行的场景编辑软件，和 V2 不是同一个程序，介绍见 <a href="https://laizhongminghu.com/studio-neo.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261218">Studio NEO 是什么</a>。</li><li>甜心选择2 的作品介绍见 <a href="https://laizhongminghu.com/honey-select-2.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261218">甜心选择2 档案</a>。</li></ul>
+<h2>第一步：先分清是哪一种情况</h2>
+<ol><li><strong>原版，没装任何插件。</strong> 先查电脑配置和显卡驱动；这种情况大多是硬件或系统环境问题。</li><li><strong>装了 MOD 和插件。</strong> 绝大多数卡住、打不开的情况出在插件和 MOD 上，重点看后面的日志和插件排查。</li><li><strong>游戏本体能进，只有工作室打不开。</strong> 工作室启动时要加载所有 MOD 的道具和地图，比游戏本体慢得多，停在启动界面不一定是卡死。</li></ol>
+<h2>第二步：第一次启动先多等一会儿</h2>
+<p>工作室首次启动明显比游戏本体慢。MOD 很多时，停在启动界面几分钟不一定是卡死。可以先等几分钟，同时打开任务管理器，看工作室进程的 CPU 或硬盘占用有没有变化；有变化说明还在加载。</p>
+<h2>第三步：看日志，找报错那一行</h2>
+<ul><li>打开游戏目录下 BepInEx 文件夹里的 LogOutput.log，看最后几十行有没有 Error 或 Exception。</li><li>想实时看，可以在 BepInEx\config\BepInEx.cfg 里把 [Logging.Console] 的 Enabled 改成 true，启动时会弹出控制台窗口。</li><li>日志最后停在哪个插件或哪个文件，通常就是排查的起点。</li></ul>
+<h2>第四步：排查插件冲突</h2>
+<ol><li>先把最近新装的插件移出 BepInEx\plugins，再启动一次。</li><li>想确认是不是插件问题，可以把 BepInEx 文件夹临时改名为 BepInEx_bk，启动一次。能打开，说明是插件问题。</li><li>把文件夹改回原名，再逐个放回插件，找出让工作室卡住的那一个。</li></ol>
+<h2>第五步：查 BepInEx 和插件版本</h2>
+<p>插件各有前置插件，前置缺失或版本过旧会让它无法工作。HS2 的插件普遍按 BepInEx 5.4.x 制作，社区整理里提醒不要用 BepInEx 6.x。</p>
+<h2>第六步：减少加载量</h2>
+<ul><li>把 mods 文件夹临时改名为 mods_bk，新建一个空的 mods 文件夹再启动。变快了，说明是 MOD 太多。</li><li>UserData\chara 里的人物卡太多也会拖慢启动，可以先把大部分人物卡移到别处。</li><li>操作前先把 UserData 文件夹整个备份到别处。</li></ul>
+<h2>第七步：检查路径和权限</h2>
+<ul><li>游戏路径太长，或夹有特殊字符，Unity 游戏可能处理不了，建议放在只含英文字母和数字的短路径里。</li><li>有玩家反馈以「管理员身份」运行后问题消失，可以试试。</li><li>保存失败时，不要把游戏装在 Program Files 之类需要提权的目录。</li></ul>
+<h2>第八步：还原干净安装</h2>
+<p>仍然不行时，把 UserData、BepInEx、mods 备份到别处。Steam 版可以先「验证游戏文件完整性」，必要时重装一份干净的游戏，确认原版工作室能打开，再把插件和 MOD 分批放回。</p>
+<h2>能打开，但画面不对</h2>
+<ul><li><strong>场景里的道具变成球体：</strong> 场景用到的道具 MOD 没装；用到 AI少女 的道具而没装 AI少女，或 AI少女 的安装位置变了，也会这样。</li><li><strong>提示 Missing MOD detected：</strong> 场景或人物卡需要的 MOD 缺失，与工作室本身无关。</li><li><strong>屏幕上有一大堆操作点：</strong> 在系统选项里把对象的显示类型改成「选择显示」，只显示选中对象的操作点。</li><li><strong>姿势不对或不生效：</strong> 与姿势相关的插件版本有问题时会出现，先检查相关插件的版本。</li></ul>
+<p>完整的排查步骤和说明，见 <a href="https://laizhongminghu.com/studio-neo-v2-troubleshoot.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261218">HS2 工作室（Studio NEO V2）打不开、卡在启动界面怎么办</a>。</p>
+<h2>常见问题</h2>
+<p><strong>Studio NEO V2 一直停在启动界面是卡死了吗？</strong></p>
+<p>不一定。工作室会加载所有 MOD 的道具和地图，首次启动很慢；MOD 或人物卡很多时尤其明显。先多等几分钟，再看日志。</p>
+<p><strong>怎么判断是不是插件冲突？</strong></p>
+<p>把 BepInEx 文件夹临时改名为 BepInEx_bk 再启动，能打开就说明是插件问题；改回原名后逐个放回插件，找到出问题的那个。</p>
+<p><strong>日志文件在哪里？</strong></p>
+<p>在游戏目录的 BepInEx 文件夹里，文件名是 LogOutput.log。</p>
+<p><strong>Studio NEO V2 有手机版吗？</strong></p>
+<p>没有。甜心选择2 和 Studio NEO V2 都是 Windows PC 软件，厂商没有发行过手机版。辨别方法见 <a href="https://laizhongminghu.com/mobile-version.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261218">PlayHome / 甜心选择2 有手机版吗</a>。</p>
+<p>甜心选择2、AI少女、PlayHome 的中文资料和社区讨论：<a href="https://illusiong.com/?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261218">illusiong.com</a>。本文只写排查思路，不提供插件、MOD 或任何安装包。</p>
+</body>
+</html>
