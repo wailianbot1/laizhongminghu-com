@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayHome 角色卡和场景卡放哪个目录：UserData 文件夹的位置、导入方法和找不到时的排查</title>
+<meta name="description" content="PlayHome 角色卡和场景卡放哪个目录：UserData 文件夹的位置、导入方法和找不到时的排查">
+<link rel="canonical" href="https://wailianbot1.github.io/laizhongminghu-com/playhome-renwuka-changjingka-mulu.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/laizhongminghu-com/">资料笔记</a></p>
+<h1>PlayHome 角色卡和场景卡放哪个目录：UserData 文件夹的位置、导入方法和找不到时的排查</h1>
+<p>搜「playhome 角色卡放哪」「playhome 人物卡文件夹」「playhome 场景卡放哪个目录」的人，多半拿到了别人分享的角色卡，却在游戏里找不到，或者分不清角色卡、场景文件和进度存档。这篇笔记按本站整理的资料说明。本文与 ILLUSION、ILLGAMES 无隶属关系；PlayHome 只能在 Windows 电脑上玩，没有手机版。</p>
+<h2>先分清三种文件</h2>
+<ul><li><strong>进度存档：</strong> 记录游戏进行到哪里。</li><li><strong>角色卡（也叫人物卡、人物存档）：</strong> 保存角色外观的文件，是一张带角色数据的 PNG 图片。</li><li><strong>场景文件：</strong> 在 Studio 场景编辑里保存的场景。Studio 属于 PlayHome 追加数据＋Studio，需要先安装本体。</li></ul>
+<p>进度存档和角色卡是不同的文件，放的位置也不同。</p>
+<h2>UserData 文件夹在哪</h2>
+<ul><li>PlayHome 的用户数据都在游戏安装目录下的 UserData 文件夹里。</li><li>进度存档、角色卡、截图分别放在 UserData 下各自的子文件夹。</li><li>不同版本的子文件夹名称可能略有差别。</li><li>找不到时，最稳妥的办法是先在游戏里存一次档、保存一个角色，再看新文件出现在哪个文件夹。</li></ul>
+<p>存档的详细说明见本站的 PlayHome 存档相关资料；人物卡的各作品对照见 <a href="https://laizhongminghu.com/character-cards.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261220">人物卡放哪、怎么导入</a>。</p>
+<h2>角色卡放哪个目录</h2>
+<ul><li>社区教程写的是 UserData\\chara 下的 female（女角色）和 male（男角色）。本站没有找到厂商说明书原文，建议用下面的办法自己验证一次。</li><li>先在游戏的角色编辑里自己保存一张角色卡，保存出来的文件在哪个文件夹，就是 PlayHome 读取角色卡的位置。</li><li>再把别人的角色卡放到同一个文件夹里。</li></ul>
+<h2>导入别人分享的角色卡</h2>
+<ol><li>先完全关闭游戏。</li><li>确认这张卡是 PlayHome 的卡。PlayHome、甜心选择、AI少女的角色卡格式不同，不能直接互相通用。</li><li>把角色卡放进 PlayHome 自己的角色卡文件夹，用不经压缩的原图。</li><li>打开游戏，在角色编辑里读取。</li></ol>
+<p>聊天软件转发过的图片常被压缩，卡里的数据会丢失。经过网盘预览或截图转存的图片也一样，要用原始的 PNG 文件。</p>
+<h2>场景卡、场景文件放哪</h2>
+<ul><li>场景编辑在 Studio 里进行。Studio 可以摆放角色、道具与灯光，调整镜头角度并保存画面。</li><li>Studio 属于追加数据＋Studio，和本体分开。说明见 <a href="https://laizhongminghu.com/playhome-studio.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261220">PlayHome 追加数据＋Studio</a>。</li><li>本站没有找到厂商写明的场景文件目录。最稳的办法和角色卡一样：先在 Studio 里保存一个自己的场景，再看新文件出现在哪个文件夹，别人分享的场景文件放到同一个位置。</li><li>打开场景时如果道具显示不对，常见原因是场景用到的道具数据本机没有。</li></ul>
+<h2>怎么备份</h2>
+<ol><li>先完全关闭游戏。</li><li>把整个 UserData 文件夹复制到别的磁盘或移动硬盘，进度和角色卡会一起备份。</li><li>如果另外保存过场景文件，也一起复制。</li><li>重装或换电脑后，装好同一版本，再把备份的 UserData 复制回去。</li></ol>
+<h2>找不到、读不出来时按顺序排查</h2>
+<ol><li><strong>放错了文件夹：</strong> 放在 chara 外面一层，或者女角色卡放进了 male。</li><li><strong>图片被改过：</strong> 转发、预览、截图转存后，角色数据可能已经丢失。</li><li><strong>卡不是这部作品的：</strong> PlayHome、甜心选择、AI少女的角色卡格式不同。</li><li><strong>放到了别的安装目录：</strong> 电脑上有多个版本时，容易放错目录。</li><li><strong>游戏没有写入权限：</strong> 游戏目录在受保护的位置（例如系统盘的程序文件夹）时，可能存不了档；可以试试以管理员身份运行。</li><li><strong>磁盘已满或杀毒软件拦截：</strong> 也会导致存不了档。</li></ol>
+<h2>常见问题</h2>
+<p><strong>PlayHome 角色卡放在哪个文件夹？</strong></p>
+<p>社区教程写的是安装目录下 UserData\\chara 里的 female 和 male。不确定时，先自己保存一张角色卡，看它出现在哪个文件夹。</p>
+<p><strong>PlayHome 的角色卡能用在甜心选择或 AI少女 里吗？</strong></p>
+<p>不能直接通用。几部作品的角色卡格式不同。</p>
+<p><strong>PlayHome 场景编辑在哪里？</strong></p>
+<p>在 Studio 里。Studio 属于追加数据＋Studio，需要先安装 PlayHome 本体。</p>
+<p><strong>PlayHome 有手机版吗？</strong></p>
+<p>没有。PlayHome 是 Windows PC 作品，厂商没有发行过手机版。辨别方法见 <a href="https://laizhongminghu.com/mobile-version.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261220">PlayHome / 甜心选择2 有手机版吗</a>。</p>
+<p>PlayHome 的作品介绍见 <a href="https://laizhongminghu.com/profile.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261220">PlayHome 作品档案</a>。PlayHome、甜心选择2、AI少女 的中文资料和社区讨论：<a href="https://illusiong.com/?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261220">illusiong.com</a>。本文不提供角色卡、游戏或任何安装包。</p>
+</body>
+</html>
