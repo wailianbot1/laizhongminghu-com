@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayHome 人物卡导入后衣服缺失、白模或材质发白怎么排查：先分清是哪一种情况</title>
+<meta name="description" content="PlayHome 人物卡导入后衣服缺失、白模或材质发白怎么排查：先分清是哪一种情况">
+<link rel="canonical" href="https://wailianbot1.github.io/laizhongminghu-com/playhome-renwuka-yifu-queshi.html">
+<meta name="robots" content="index, follow">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<p><a href="https://wailianbot1.github.io/laizhongminghu-com/">资料笔记</a></p>
+<h1>PlayHome 人物卡导入后衣服缺失、白模或材质发白怎么排查：先分清是哪一种情况</h1>
+<p>搜「playhome 人物卡导入后衣服缺失」「playhome 角色白模」「playhome 人物卡材质发白」的人，多半已经把人物卡放进了文件夹，游戏里也能读取，但读出来的角色和预览图不一样：衣服不见了，角色变成白色模型，或者材质颜色发白。这篇笔记按本站整理的资料，给出排查顺序。本文与 ILLUSION、ILLGAMES 无隶属关系；PlayHome 只能在 Windows 电脑上玩，没有手机版。</p>
+<h2>先分清是哪一种情况</h2>
+<ul><li><strong>人物卡在列表里根本看不到：</strong> 这是读取不到，多半是放错了文件夹，或者图片被压缩过。</li><li><strong>能读取，但衣服缺失：</strong> 多半是卡里用到的服装本机没有，或者卡不是这部作品的。</li><li><strong>角色变成白色模型：</strong> 常见于角色模型或相关数据没有正确加载。</li><li><strong>材质发白、颜色不对：</strong> 可能与材质、贴图相关的内容缺失有关，也可能是显示设置的问题。</li></ul>
+<p>先看清属于哪一种，再往下排查。</p>
+<h2>排查顺序</h2>
+<ol><li><strong>确认这张卡属于 PlayHome。</strong> 本站的结论是：PlayHome、甜心选择、甜心选择2、AI少女 的角色卡、存档与 MOD 格式各不相同，不要默认通用。先看来源说明里写的是哪一部作品。</li><li><strong>确认图片是 PNG 原图。</strong> 经过聊天软件转发、网盘缩略预览或截图转存的图片，里面的角色数据可能已经丢失。要用原图，不要解压或改后缀。</li><li><strong>用自己保存的人物卡做对照。</strong> 在 PlayHome 的角色编辑里自己保存一张人物卡，再读取它。自己的卡显示正常、别人的卡出问题，说明问题多半在那张卡依赖的内容上。</li><li><strong>看卡里用到的服装和追加内容。</strong> 外观和预览不一样、服装缺失，常见原因是卡里用到的追加内容或 MOD 本机没有。PlayHome 的追加数据＋Studio 在本体之上追加了服装、发型等数据，需要先安装本体；如果卡用到了追加数据里的服装，而本机只有本体，就可能显示不全。</li><li><strong>看有没有提示缺少内容。</strong> 有提示时，按提示确认缺的是哪一类。</li><li><strong>确认放进了正确的安装目录。</strong> 机器上有多个版本时，卡可能放进了另一个目录，或者读取到的是别的文件。</li><li><strong>先备份再调整。</strong> 操作前把安装目录下的 UserData 文件夹整个复制到别处备份。</li></ol>
+<h2>人物卡放在哪</h2>
+<p>社区教程写的是 PlayHome 的人物卡放在安装目录下的 UserData\chara 里，女性角色在 female、男性角色在 male。本站没有找到厂商说明书原文，最稳的办法是先在游戏里保存一张自己的卡，看它出现在哪个文件夹，再把别人的卡放到同一个文件夹里。</p>
+<p>位置和导入步骤的完整说明，见 <a href="https://laizhongminghu.com/character-cards.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261224">I 社游戏人物卡放哪、怎么导入、为什么读不出来</a>。追加数据＋Studio 的说明见 <a href="https://laizhongminghu.com/playhome-studio.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261224">PlayHome 追加数据＋Studio</a>。</p>
+<h2>平台说明</h2>
+<p>PlayHome、甜心选择、甜心选择2、AI少女、Room Girl 都是 Windows 电脑作品，厂商没有发行过它们的手机版。写着「手机版」「安卓版」的页面不是厂商发行的版本，辨别方法见 <a href="https://laizhongminghu.com/mobile-version.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261224">PlayHome / 甜心选择2 有手机版吗</a>。Room Girl 的资料见 <a href="https://laizhongminghu.com/room-girl.html?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261224">Room Girl 是什么</a>。</p>
+<h2>常见问题</h2>
+<p><strong>PlayHome 人物卡导入后衣服缺失是为什么？</strong></p>
+<p>常见原因是卡里用到的服装或追加内容本机没有，或者卡不是 PlayHome 的。先用自己保存的卡做对照。</p>
+<p><strong>角色变成白色模型怎么办？</strong></p>
+<p>先确认卡是 PlayHome 的、是 PNG 原图，再看卡里用到的内容本机是否齐全。</p>
+<p><strong>别的作品的人物卡能在 PlayHome 里用吗？</strong></p>
+<p>不要默认通用，各作品的角色卡格式各不相同。</p>
+<p><strong>PlayHome 有手机版吗？</strong></p>
+<p>没有，只能在 Windows 电脑上玩。</p>
+<p>PlayHome 和 I 社作品的中文资料与社区讨论，可到 <a href="https://illusiong.com/?utm_source=github&amp;utm_medium=wailian&amp;utm_campaign=lzmh-20261224">ILLUSION 中文入口 illusiong.com</a> 查看。本文不提供游戏、人物卡、MOD 或任何文件。</p>
+</body>
+</html>
